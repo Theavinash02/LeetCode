@@ -6,6 +6,3 @@ class Solution:
             nums1.append(nums[i+n])
         return nums1
             
-
-
-        
